@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+Content/bin/
+Content/obj/
+*.mgstats
+.DS_Store
+Thumbs.db
+*.log
+*.nupkg
+*.snupkg
+packages/
